@@ -1,5 +1,5 @@
 -- In beta 🤓
--- TODO: Plus UI relies on Roblox's internal node names.
+-- TODO: Plus UI relies on Roblox's internal node names
 local PIECES = {
 	Summary =
 		{C = "Frame", N = "DiscountSummary", T = {"auto-y", "gui-object-defaults", "padding-xxsmall", "size-full-0"}, P = {AnchorPoint = "0, 0", AutomaticSize = "Enum.AutomaticSize.None", BackgroundColor3 = "0.639216, 0.635294, 0.647059", BackgroundTransparency = "0", ClipsDescendants = "false", Interactable = "true", LayoutOrder = "2", Position = "{0, 0}, {0, 0}", Rotation = "0", Size = "{0, 0}, {0, 0}", Transparency = "0", Visible = "true", ZIndex = "1"}, K = {
